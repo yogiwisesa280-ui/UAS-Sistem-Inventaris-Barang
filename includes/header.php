@@ -14,6 +14,7 @@ $currentPage = $currentPage ?? '';
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 </head>
 <body>
 
@@ -47,10 +48,10 @@ $currentPage = $currentPage ?? '';
 
             <span class="nav-heading">Transaksi</span>
             <a href="barang_masuk.php" class="nav-link <?= $currentPage === 'barang_masuk' ? 'active' : '' ?>">
-                <i class="fa-solid fa-arrow-down-to-bracket"></i> <span>Barang Masuk</span>
+                <i class="fa-solid fa-download"></i> <span>Barang Masuk</span>
             </a>
             <a href="barang_keluar.php" class="nav-link <?= $currentPage === 'barang_keluar' ? 'active' : '' ?>">
-                <i class="fa-solid fa-arrow-up-from-bracket"></i> <span>Barang Keluar</span>
+                <i class="fa-solid fa-upload"></i> <span>Barang Keluar</span>
             </a>
 
             <?php if (Auth::isAdmin()): ?>
